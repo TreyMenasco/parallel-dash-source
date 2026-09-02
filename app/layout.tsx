@@ -13,6 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+
+  
+
   metadataBase: new URL(process.env.SITE_URL ?? 'http://localhost:3000'),
   title: 'Parallel Dash — Two Lane Arcade Runner',
   description: 'Switch tracks, dodge barriers, and chase your high score in a neon two-lane arcade runner.',

@@ -1,3 +1,4 @@
+// This hook is used to determine if the current viewport width is considered "mobile" based on a defined breakpoint. It uses the `window.matchMedia` API to listen for changes in the viewport width and updates the state accordingly. The hook returns a boolean indicating whether the current viewport is mobile or not.
 import * as React from 'react';
 
 const MOBILE_BREAKPOINT = 768;
